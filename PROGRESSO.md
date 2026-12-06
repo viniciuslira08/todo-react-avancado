@@ -18,3 +18,4 @@
 - Criação do hook useTarefas para ler o contexto
 - Criação do componente ItemTarefa com React.memo
 - Criação do componente ListaTarefas
+- Criação do componente FormularioTarefa
