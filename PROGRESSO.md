@@ -20,3 +20,4 @@
 - Criação do componente ListaTarefas
 - Criação do componente FormularioTarefa
 - Criação do componente FiltrosTarefas
+- Ligação dos componentes e do contexto no App
