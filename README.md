@@ -54,7 +54,7 @@ todo-react-avancado/
 Pré-requisito: ter o Node.js instalado.
 
 ```bash
-git clone https://github.com/SEU-USUARIO/todo-react-avancado.git
+git clone https://github.com/viniciuslira08/todo-react-avancado.git
 cd todo-react-avancado
 npm install
 npm run dev
