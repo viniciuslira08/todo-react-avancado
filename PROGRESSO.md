@@ -14,3 +14,4 @@
 ## 06/12/2026
 - Criação do hook useCampo
 - Criação do contexto TarefasContexto
+- Criação do TarefasProvider com adicionar, concluir, remover e filtrar
