@@ -22,3 +22,4 @@
 - Criação do componente FiltrosTarefas
 - Ligação dos componentes e do contexto no App
 - Correção dos hooks useCampo e useArmazenamentoLocal
+- Estilos Mobile First no index.css
