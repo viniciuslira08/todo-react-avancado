@@ -21,3 +21,4 @@
 - Criação do componente FormularioTarefa
 - Criação do componente FiltrosTarefas
 - Ligação dos componentes e do contexto no App
+- Correção dos hooks useCampo e useArmazenamentoLocal
