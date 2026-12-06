@@ -1,10 +1,18 @@
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 
-export default function useCampo(valorInicial = '') {
-  const [valor, setValor] = useState(valorInicial)
+export default function useArmazenamentoLocal(chave, valorInicial) {
+  const [valor, setValor] = useState(() => {
+    try {
+      const salvo = localStorage.getItem(chave)
+      return salvo !== null ? JSON.parse(salvo) : valorInicial
+    } catch {
+      return valorInicial
+    }
+  })
 
-  const aoMudar = (evento) => setValor(evento.target.value)
-  const limpar = () => setValor(valorInicial)
+  useEffect(() => {
+    localStorage.setItem(chave, JSON.stringify(valor))
+  }, [chave, valor])
 
-  return { valor, aoMudar, limpar }
+  return [valor, setValor]
 }
