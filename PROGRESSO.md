@@ -15,3 +15,4 @@
 - Criação do hook useCampo
 - Criação do contexto TarefasContexto
 - Criação do TarefasProvider com adicionar, concluir, remover e filtrar
+- Criação do hook useTarefas para ler o contexto
