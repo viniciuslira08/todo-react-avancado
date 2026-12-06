@@ -19,3 +19,4 @@
 - Criação do componente ItemTarefa com React.memo
 - Criação do componente ListaTarefas
 - Criação do componente FormularioTarefa
+- Criação do componente FiltrosTarefas
