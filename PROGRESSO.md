@@ -17,3 +17,4 @@
 - Criação do TarefasProvider com adicionar, concluir, remover e filtrar
 - Criação do hook useTarefas para ler o contexto
 - Criação do componente ItemTarefa com React.memo
+- Criação do componente ListaTarefas
