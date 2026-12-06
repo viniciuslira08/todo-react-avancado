@@ -5,8 +5,6 @@
 - Setup do projeto com Vite
 - Criação das pastas e arquivos em português
 
-# Progresso do projeto
-
 ## 05/12/2026
 - Criação da pasta e inicialização do Git
 - Estrutura de pastas e arquivos em português
@@ -15,3 +13,4 @@
 
 ## 06/12/2026
 - Criação do hook useCampo
+- Criação do contexto TarefasContexto
