@@ -12,3 +12,6 @@
 - Estrutura de pastas e arquivos em português
 - Setup do React com Vite feito manualmente
 - Primeira renderização do título Todo List
+
+## 06/12/2026
+- Criação do hook useCampo
